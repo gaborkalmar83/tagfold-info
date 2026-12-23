@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tagfold.kalmarium.com/sitemap.xml
